@@ -10,7 +10,7 @@ public static class ProductData
         {
             new Product
             {
-                Name = "Fågelhold",
+                Name = "Fågelholk",
                 Description = "Handgjord i trä",
                 Price = 299
             },
@@ -25,7 +25,7 @@ public static class ProductData
             new Product
             {
                 Name = "Trähäst",
-                Description = "Lakerad trähäst",
+                Description = "Lackerad trähäst",
                 Price = 399
             }
         };
