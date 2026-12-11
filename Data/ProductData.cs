@@ -19,7 +19,14 @@ public static class ProductData
             {
                 Name = "Träkatt",
                 Description = "Snidad träkatt",
-                Price = 299
+                Price = 199
+            },
+
+            new Product
+            {
+                Name = "Trähäst",
+                Description = "Lakerad trähäst",
+                Price = 399
             }
         };
             
