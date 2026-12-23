@@ -5,10 +5,18 @@ namespace DenGalnaTraslojden.Controllers;
 
 public class ProductsController : Controller
 {
+    private readonly IProductRepository _repository;
+
+    public ProductsController(IProductRepository repository)
+    {
+        _repository = repository;
+    }
+
     public IActionResult Index()
     {
-        var products = ProductData.GetProducts();
-
+        var products = _repository.GetProducts();
+        
         return View(products);
     }
+
 }
