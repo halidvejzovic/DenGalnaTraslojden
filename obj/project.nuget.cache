@@ -1,8 +1,13 @@
 {
   "version": 2,
-  "dgSpecHash": "IVAuvpBVjTk=",
+  "dgSpecHash": "fL3Z4oTMkaI=",
   "success": true,
   "projectFilePath": "C:\\Users\\halid\\Desktop\\Webbutvecklare.NET\\Webbapplikation\\Övning - händelsestyrning och DOM\\MuseumNatt\\DenGalnaTraslojden\\DenGalnaTraslojden.csproj",
-  "expectedPackageFiles": [],
+  "expectedPackageFiles": [
+    "C:\\Users\\halid\\.nuget\\packages\\microsoft.entityframeworkcore\\10.0.0\\microsoft.entityframeworkcore.10.0.0.nupkg.sha512",
+    "C:\\Users\\halid\\.nuget\\packages\\microsoft.entityframeworkcore.abstractions\\10.0.0\\microsoft.entityframeworkcore.abstractions.10.0.0.nupkg.sha512",
+    "C:\\Users\\halid\\.nuget\\packages\\microsoft.entityframeworkcore.analyzers\\10.0.0\\microsoft.entityframeworkcore.analyzers.10.0.0.nupkg.sha512",
+    "C:\\Users\\halid\\.nuget\\packages\\microsoft.entityframeworkcore.inmemory\\10.0.0\\microsoft.entityframeworkcore.inmemory.10.0.0.nupkg.sha512"
+  ],
   "logs": []
 }
