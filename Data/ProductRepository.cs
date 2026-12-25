@@ -2,9 +2,9 @@ using DenGalnaTraslojden.Models;
 
 namespace DenGalnaTraslojden.Data;
 
-public static class ProductData
+public class ProductRepository : IProductRepository
 {
-    public static List<Product> GetProducts()
+    public List<Product> GetProducts()
     {
         return new List<Product>()
         {
