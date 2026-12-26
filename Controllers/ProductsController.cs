@@ -12,11 +12,25 @@ public class ProductsController : Controller
         _repository = repository;
     }
 
+    // Visar alla produkter
     public IActionResult Index()
     {
         var products = _repository.GetProducts();
-        
+
         return View(products);
     }
 
+    // Visar produkter från en viss kategori
+    public IActionResult Category(string id)
+    {
+        var products = _repository.GetProductsByCategory(id);
+
+        if (products.Count == 0)
+        {
+            return NotFound();
+        }
+
+        return View("Index", products);
+        
+    }
 }

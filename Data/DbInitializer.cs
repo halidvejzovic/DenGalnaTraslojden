@@ -21,8 +21,8 @@ public class DbInitializer
                 Category = "Träföremål"
             },
             new Product {
-                Name = "Trähund ",
-                Description = "Snidad träkatt",
+                Name = "Trähund",
+                Description = "Snidad trähund",
                 Price = 199,
                 Category = "Träföremål"
             },
@@ -87,7 +87,7 @@ public class DbInitializer
             },
             new Product {
                 Name = "Träarmband",
-                Description = "Armdand av poleraat trä",
+                Description = "Armband av polerat trä",
                 Price = 129,
                 Category = "Smycken"
             },
@@ -98,7 +98,7 @@ public class DbInitializer
                 Category = "Smycken"
             },
             new Product {
-                Name = "Trörhängen",
+                Name = "Träörhängen",
                 Description = "Handgjorda örhängen i trä",
                 Price = 179,
                 Category = "Smycken"
@@ -130,7 +130,7 @@ public class DbInitializer
             },
             new Product {
                 Name = "Trähjärta",
-                Description = "Dekorativt format som ett hjärta i trä",
+                Description = "Dekoration formad som ett hjärta i trä",
                 Price = 149,
                 Category = "Dekoration"
             },
