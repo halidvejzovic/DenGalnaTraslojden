@@ -1,12 +1,27 @@
 @model List<DenGalnaTraslojden.Models.Product>
 
-<h1>Alsters</h1><br/>
+@{
+    var category = ViewBag.Category as string;
+}
+
+@if (!string.IsNullOrEmpty(category))
+{
+    <h1>Category: @category</h1>
+}
+
+else
+{
+    <h1>Alster</h1><br/>
+}
+
+<br />
 
 @foreach (var product in Model)
 {
     <div class="product">
         <h2>@product.Name</h2>
         <p>@product.Description</p>
-        <p>Price: @product.Price</p>
-    </div><br />
+        <p>Pris: @product.Price kr</p>
+    </div>
+    <br />
 }
