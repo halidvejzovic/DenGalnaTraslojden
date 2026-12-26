@@ -4,31 +4,23 @@ namespace DenGalnaTraslojden.Data;
 
 public class ProductRepository : IProductRepository
 {
+    private readonly AppDbContext _context;
+
+    // Konstruktor som tar emot databaskopplingen.
+    public ProductRepository(AppDbContext context)
+    {
+        _context = context;
+    }
+
+    // Hämtar alla produkter från databasen
     public List<Product> GetProducts()
     {
-        return new List<Product>()
-        {
-            new Product
-            {
-                Name = "Fågelholk",
-                Description = "Handgjord i trä",
-                Price = 299
-            },
+        return _context.Products.ToList();
+    }
 
-            new Product
-            {
-                Name = "Träkatt",
-                Description = "Snidad träkatt",
-                Price = 199
-            },
-
-            new Product
-            {
-                Name = "Trähäst",
-                Description = "Lackerad trähäst",
-                Price = 399
-            }
-        };
-            
+    // Hämtar produkter från en viss kategori
+    public List<Product> GetProductsByCategory(string category)
+    {
+        return _context.Products.Where(p => p.Category == category).ToList();
     }
 }
