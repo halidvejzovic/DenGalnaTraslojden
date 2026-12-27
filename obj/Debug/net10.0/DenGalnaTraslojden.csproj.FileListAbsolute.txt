@@ -96,3 +96,8 @@ C:\Users\halid\Desktop\Webbutvecklare.NET\Webbapplikation\Övning - händelsesty
 C:\Users\halid\Desktop\Webbutvecklare.NET\Webbapplikation\Övning - händelsestyrning och DOM\MuseumNatt\DenGalnaTraslojden\obj\Debug\net10.0\DenGalnaTraslojden.pdb
 C:\Users\halid\Desktop\Webbutvecklare.NET\Webbapplikation\Övning - händelsestyrning och DOM\MuseumNatt\DenGalnaTraslojden\obj\Debug\net10.0\DenGalnaTraslojden.genruntimeconfig.cache
 C:\Users\halid\Desktop\Webbutvecklare.NET\Webbapplikation\Övning - händelsestyrning och DOM\MuseumNatt\DenGalnaTraslojden\obj\Debug\net10.0\ref\DenGalnaTraslojden.dll
+C:\Users\halid\Desktop\Webbutvecklare.NET\Webbapplikation\Övning - händelsestyrning och DOM\MuseumNatt\DenGalnaTraslojden\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\halid\Desktop\Webbutvecklare.NET\Webbapplikation\Övning - händelsestyrning och DOM\MuseumNatt\DenGalnaTraslojden\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\halid\Desktop\Webbutvecklare.NET\Webbapplikation\Övning - händelsestyrning och DOM\MuseumNatt\DenGalnaTraslojden\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.InMemory.dll
+C:\Users\halid\Desktop\Webbutvecklare.NET\Webbapplikation\Övning - händelsestyrning och DOM\MuseumNatt\DenGalnaTraslojden\obj\Debug\net10.0\DenGalnaTraslojden.csproj.AssemblyReference.cache
+C:\Users\halid\Desktop\Webbutvecklare.NET\Webbapplikation\Övning - händelsestyrning och DOM\MuseumNatt\DenGalnaTraslojden\obj\Debug\net10.0\DenGalna.B42D5F87.Up2Date
