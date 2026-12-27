@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("DenGalnaTraslojden")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b5c058aef413f8e2e41a163292c5a5052494d653")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8630028de0017bceaf2767cd0528958d1e4159a9")]
 [assembly: System.Reflection.AssemblyProductAttribute("DenGalnaTraslojden")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DenGalnaTraslojden")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -30,6 +30,8 @@ public class ProductsController : Controller
             return NotFound();
         }
 
+        ViewBag.Category = id;
+
         return View("Index", products);
         
     }
